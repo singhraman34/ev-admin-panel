@@ -1,0 +1,27 @@
+{
+  "overview": "Enterprise-grade EV Charging Station Admin Panel — a full SaaS dashboard for managing charging networks, monitoring stations, handling billing, and controlling chargers in real time.",
+  "features": [
+    "Dashboard with KPIs, charts, and activity feed",
+    "Charging stations management with CRUD and status indicators",
+    "Connector/charger management per station",
+    "User/customer management with charging history",
+    "Transactions and billing with invoice UI",
+    "Pricing and tariff rule management",
+    "Remote control panel for start/stop/lock simulation",
+    "Alerts and notifications center",
+    "Reports and analytics with export",
+    "Role-based admin management",
+    "Settings with company profile, payments, and API keys"
+  ],
+  "category": "dashboard",
+  "tags": [
+    "ev",
+    "charging",
+    "admin",
+    "dashboard",
+    "saas",
+    "enterprise",
+    "energy"
+  ],
+  "last_updated": "2026-05-02T10:45:01.402Z"
+}
